@@ -82,6 +82,8 @@ Installation from https://pypi.org/project/indipydriver
 
 indipyserver available from https://pypi.org/project/indipyserver
 
+indipygui available from https://pypi.org/project/indipygui
+
 indipyweb available from https://pypi.org/project/indipyweb
 
 indipyterm available from https://pypi.org/project/indipyterm
