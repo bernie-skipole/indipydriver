@@ -17,11 +17,23 @@ Associated packages:
 indipyserver
 ^^^^^^^^^^^^
 
+A Python INDI server, serves INDI drivers on a port.
+
 https://github.com/bernie-skipole/indipyserver
 
 https://pypi.org/project/indipyserver/
 
 https://indipyserver.readthedocs.io
+
+
+indipygui
+^^^^^^^^^
+
+Tkinter based GUI client.
+
+https://github.com/bernie-skipole/indipygui
+
+https://pypi.org/project/indipygui
 
 
 indipyweb

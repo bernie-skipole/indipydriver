@@ -47,7 +47,7 @@ However before creating an example it may be worth looking at clients first.
 Clients
 =======
 
-To connect to the INDI service, and display the instrument properties you need a client. Clients could be written for a particular instrument, or could be general purpose, able to display any instrument. Two such are are shown below.
+To connect to the INDI service, and display the instrument properties you need a client. Clients could be written for a particular instrument, or could be general purpose, able to display any instrument.
 
 indipyterm
 ^^^^^^^^^^
@@ -56,11 +56,7 @@ The associated package indipyterm provides a terminal client, using the 'textual
 
 https://pypi.org/project/indipyterm
 
-The client can be run from a virtual environment with
-
-indipyterm [options]
-
-or with
+This is usually installed into a virtual environment and then run with
 
 python3 -m indipyterm [options]
 
@@ -89,18 +85,28 @@ Further information about indipyterm can be found from:
 https://github.com/bernie-skipole/indipyterm
 
 
+indipygui
+^^^^^^^^^
+
+Similarly indipygui is a tkinter based GUI terminal available at
+
+https://pypi.org/project/indipygui
+
+https://github.com/bernie-skipole/indipygui
+
+and looks like:
+
+.. image:: ./images/indipygui.png
+
+
 indipyweb
 ^^^^^^^^^
 
-The associated package indipyweb provides a client which serves web pages, and is also available from Pypi.
+indipyweb is another INDI client which serves web pages, and is also available from Pypi.
 
 https://pypi.org/project/indipyweb
 
-The client can be run from a virtual environment with
-
-indipyweb [options]
-
-or with
+This is usually installed into a virtual environment and then run with
 
 python3 -m indipyweb [options]
 

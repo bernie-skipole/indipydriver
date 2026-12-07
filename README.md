@@ -24,6 +24,11 @@ This is one of associated packages.
 
 **Indipyterm** is a terminal client, which connects to the serving port and can be run to view the instrument controls.
 
+**Indipygui** is a tkinter based GUI client.
+
+**Indipyclient** is a Python package providing classes which operate client connectivity to a serving port.
+
+Indipyclient is used by the above clients and also can be used to create controlling scripts.
 
 Indipyterm can be remote, or could work on the same machine. As it is a terminal client, it could be run from an SSH connection, conveniently allowing headless operation.
 
