@@ -88,7 +88,7 @@ https://github.com/bernie-skipole/indipyterm
 indipygui
 ^^^^^^^^^
 
-Similarly indipygui is a tkinter based GUI terminal available at
+Similarly indipygui is a tkinter based GUI client available at
 
 https://pypi.org/project/indipygui
 
