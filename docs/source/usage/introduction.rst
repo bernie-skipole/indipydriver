@@ -25,14 +25,15 @@ This is one of associated packages.
 
 **Indipyserver** provides an 'IPyServer' class to run drivers and serve the INDI protocol on a port.
 
-**Indipygui** is a tkinter based GUI client.
+**Indipygui** is a tkinter based GUI client, which connects to the serving INDI port.
 
 **Indipyweb** is an INDI client and a web server, it connects to the serving INDI port and provides a web view of instruments.
 
 **Indipyterm** is a terminal client, which connects to the serving port and can be run to view the instrument controls.
 
+Indipyterm can be remote, or could work on the same machine. As it is a terminal client, it could be run from an SSH connection, conveniently allowing secure headless operation.
 
-Indipyterm can be remote, or could work on the same machine. As it is a terminal client, it could be run from an SSH connection, conveniently allowing headless operation.
+**Indipyclient** is a Python package providing classes which operate client connectivity to a serving port. Used by the above clients, and can also be used by your own code to control drivers.
 
 These packages are available on Pypi, and should interwork with other services that follow the INDI specification.
 
