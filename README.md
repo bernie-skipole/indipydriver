@@ -87,3 +87,5 @@ indipygui available from https://pypi.org/project/indipygui
 indipyweb available from https://pypi.org/project/indipyweb
 
 indipyterm available from https://pypi.org/project/indipyterm
+
+indipyclient available from https://pypi.org/project/indipygui
